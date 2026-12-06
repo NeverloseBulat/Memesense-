@@ -1,0 +1,11 @@
+{
+    "geode": "v5.11.2",
+    "gd": {
+        "android": "2.2081"
+    },
+    "id": "neverlosebulat.instantcomplete",
+    "name": "Instant Complete",
+    "version": "v1.0.0",
+    "developer": "NeverloseBulat",
+    "description": "Instant Complete for Geometry Dash."
+}
